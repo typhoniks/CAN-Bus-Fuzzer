@@ -17,7 +17,7 @@ https://sectornull.com/diy-10-can-bus-fuzzer/
 
 - MCU: ESP32 (Wemos D1 R32 or equivalent)
 - Transceiver: SN65HVD230 (3.3V)
-- Serial: 921600 baud
+- Serial: 115200 baud (However the more speed is better for example 921600 baud but most of the tools just support 115200 so this baud will just do fine)
 
 ## Wiring Pinout
 
@@ -57,7 +57,6 @@ Captured datasets for benchmarking and reverse engineering.
 
 | File Name | Format | Description | Download |
 | :--- | :---: | :--- | :---: |
-| **Nissan-350z-GVRET-YouTuber** | `.csv` | Raw GVRET capture from Nissan 350z | [📥 Download](Example%20Packets/Nissan-350z-GVRET-YouTuber.csv) |
 | **prius-decoded** | `.txt` | Decoded PIDs and function mappings for 2010 Prius | [📥 Download](Example%20Packets/prius-decoded.txt) |
 | **prius-filtered-log** | `.csv` | Cleaned traffic log with noise removed | [📥 Download](Example%20Packets/prius-filtered-log.csv) |
 | **prius-saved-log** | `.csv` | Full session raw capture log | [📥 Download](Example%20Packets/prius-saved-log.csv) |
