@@ -1,0 +1,84 @@
+<svg width="1100" height="560" viewBox="0 0 1100 560"
+     xmlns="http://www.w3.org/2000/svg"
+     font-family="monospace">
+
+  <!-- Background -->
+  <rect width="1100" height="560" fill="#0b1a2a"/>
+
+  <style>
+    .board { fill: #eef6ee; stroke: #8fbf9f; stroke-width: 2; }
+    .pcb   { fill: #dfeee3; stroke: #6aa37a; stroke-width: 2; }
+    .chip  { fill: #2b2b2b; stroke: #555; stroke-width: 2; }
+    .pin   { fill: #cfcfcf; }
+    .title { font-size: 18px; font-weight: bold; fill: #ffffff; }
+    .label { font-size: 14px; fill: #000000; }
+    .wire  { stroke-width: 4; fill: none; stroke-linecap: round; }
+
+    .cyan   { stroke: #4ddcff; }   /* CAN H */
+    .green  { stroke: #5fd38d; }   /* CAN L */
+    .red    { stroke: #e63946; }   /* GND */
+    .yellow { stroke: #ffd166; }   /* RX */
+    .orange { stroke: #f4a261; }   /* TX */
+    .blue   { stroke: #3fa9f5; }   /* VCC */
+  </style>
+
+  <!-- OBD2 CONNECTOR (COMPACT, REALISTIC) -->
+  <polygon points="60,200 260,200 230,310 90,310"
+           class="board"/>
+  <text x="160" y="175" text-anchor="middle" class="title">OBD2 PORT</text>
+
+  <text x="80" y="235" class="label">Pin 6 CAN H</text>
+  <text x="80" y="265" class="label">Pin 14 CAN L</text>
+  <text x="80" y="295" class="label">Pin 5 GND</text>
+
+  <!-- SN65HVD230 IC -->
+  <rect x="520" y="220" width="120" height="90" rx="6" class="chip"/>
+  <text x="580" y="205" text-anchor="middle" class="title">SN65HVD230</text>
+
+  <!-- SN65 pins -->
+  <g class="pin">
+    <rect x="510" y="240" width="10" height="8"/>
+    <rect x="510" y="270" width="10" height="8"/>
+
+    <rect x="640" y="235" width="10" height="8"/>
+    <rect x="640" y="255" width="10" height="8"/>
+    <rect x="640" y="275" width="10" height="8"/>
+    <rect x="640" y="295" width="10" height="8"/>
+  </g>
+
+  <text x="470" y="247" class="label">CAN H</text>
+  <text x="470" y="277" class="label">CAN L</text>
+
+  <text x="660" y="243" class="label">VCC</text>
+  <text x="660" y="263" class="label">RXD</text>
+  <text x="660" y="283" class="label">TXD</text>
+  <text x="660" y="303" class="label">GND</text>
+
+  <!-- ESP32 PCB -->
+  <rect x="820" y="120" width="240" height="360" rx="14" class="pcb"/>
+  <text x="940" y="95" text-anchor="middle" class="title">ESP32 DEV BOARD</text>
+
+  <g class="pin">
+    <rect x="810" y="210" width="10" height="10"/>
+    <rect x="810" y="250" width="10" height="10"/>
+    <rect x="810" y="290" width="10" height="10"/>
+    <rect x="810" y="330" width="10" height="10"/>
+  </g>
+
+  <text x="830" y="220" class="label">GND</text>
+  <text x="830" y="260" class="label">3.3V</text>
+  <text x="830" y="300" class="label">GPIO 5 RX</text>
+  <text x="830" y="340" class="label">GPIO 4 TX</text>
+
+  <!-- Wires: OBD2 to SN65 -->
+  <path d="M260 235 C360 230, 460 240, 510 244" class="wire cyan"/>
+  <path d="M260 265 C360 265, 460 270, 510 274" class="wire green"/>
+  <path d="M260 295 C400 330, 540 330, 640 300" class="wire red"/>
+
+  <!-- Wires: SN65 to ESP32 -->
+  <path d="M650 243 C720 240, 760 260, 810 255" class="wire blue"/>
+  <path d="M650 263 C720 280, 760 300, 810 295" class="wire yellow"/>
+  <path d="M650 283 C720 310, 760 340, 810 335" class="wire orange"/>
+  <path d="M650 303 C720 230, 760 220, 810 215" class="wire red"/>
+
+</svg>
