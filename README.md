@@ -108,3 +108,12 @@ https://sectornull.com/diy-10-can-bus-fuzzer/
 ## License
 
 MIT License
+
+
+---
+
+## Learn CAN bus hacking hands-on
+
+This tool comes from what we teach at **[Ocsaly Academy](https://ocsaly.com/?utm_source=github&utm_medium=readme&utm_campaign=repos&utm_content=canfuzzer_footer)**. In **[Car Electronics & Car Hacking: Diagnose, Fix and Hack](https://ocsaly.com/courses/can-bus-hacking/?utm_source=github&utm_medium=readme&utm_campaign=repos&utm_content=canfuzzer_course)** you sniff, decode and replay a real car's CAN traffic with simple do-it-yourself tools like this one, then use it to diagnose faults. 7+ hours of video, lifetime access.
+
+Free reference: **[ECU pinouts for 207 Bosch, Siemens and Delphi ECUs](https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=readme&utm_campaign=repos&utm_content=canfuzzer_pinouts)**
